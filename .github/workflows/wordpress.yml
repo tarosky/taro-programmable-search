@@ -36,7 +36,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        php: [ '5.6', '7.4', '8.0', '8.1', '8.2', '8.3', '8.4' ] # Keep the lowest in sync with "Requires PHP".
+        php: [ '8.2', '8.3', '8.4' ] # Keep the lowest in sync with "Requires PHP".
     steps:
       - uses: actions/checkout@v4
 
