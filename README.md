@@ -3,8 +3,8 @@
 
 Tags: search, google, multisite  
 Contributors: tarosky, Takahashi_Fumiki  
-Tested up to: 5.8  
-Requires at least: 5.4  
+Tested up to: 7.1  
+Requires at least: 6.1  
 Requires PHP: 8.2  
 Stable Tag: nightly  
 License: GPLv3 or later  
